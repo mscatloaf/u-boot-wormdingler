@@ -1,0 +1,2 @@
+0;uboot;uboot;u-boot for coreboot on ARM
+1;uboot;uboot;u-boot for coreboot on ARM
